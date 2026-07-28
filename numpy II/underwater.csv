@@ -1,0 +1,31 @@
+resident_name,occupation,aquatic_species,residence_depth,neighborhood,years_lived,housing_type,income,education_level,favorite_activity,census_date
+SpongeBob,Sponge,Sponge,5,Shell Shore,12,seaweed,1500,basic,Frying Krabby Patties,2025-03-01
+Mr. Krabs,Crab,Red Crab,12,Tidepool Terrace,15,coral,10000,advanced,Counting Money,2025-03-01
+Ariel,Human Collector,Mermaid,20,Seaweed Gardens,10,seaweed,5000,advanced,Singing,2025-03-01
+Flying Dutchman,Ghost,Ghost,0,Shell Shore,100,seaweed,0,basic,Haunting,2025-03-01
+Barnacle Boy,Sidekick,Barnacle,6,Bubble Bay,4,seaweed,900,basic,Assisting Mermaid Man,2025-03-01
+Dirty Bubble,Evil Bubble,Bubble,1,Shell Shore,2,shell,200,basic,Being Dirty,2025-03-01
+Kevin,Star,Starfish,10,Tidepool Terrace,8,coral,1100,basic,Being Dumb,2025-03-01
+Larry,Lobster,Lobster,22,Seaweed Gardens,11,coral,3500,intermediate,Bodybuilding,2025-03-01
+Karen,Computer,Computer,14,Tidepool Terrace,2,shell,6000,advanced,Calculating,2025-03-01
+Patrick,Star,Starfish,8,Bubble Bay,7,shell,1000,basic,Doing Nothing,2025-03-01
+DoodleBob,Artist,Doodle,2,Shell Shore,1,seaweed,100,basic,Drawing,2025-03-01
+Bubble Bass,Food Critic,Bass,28,Coral Cove,17,shell,7000,advanced,Eating,2025-03-01
+Mermaid Man,Superhero,Mermaid,40,Coral Cove,25,coral,12000,advanced,Fighting Crime,2025-03-01
+Bubble Buddy,Friend,Bubble,3,Shell Shore,1,shell,100,basic,Floating,2025-03-01
+Potty,Toilet,Toilet,4,Shell Shore,3,shell,300,basic,Flushing,2025-03-01
+Dory,Memory Keeper,Blue Tang,15,Seaweed Gardens,3,shell,2000,intermediate,Forgetting,2025-03-01
+Mindy,Genius,Whale,27,Seaweed Gardens,14,shell,7500,advanced,Inventing,2025-03-01
+Gary,Snail,Snail,7,Bubble Bay,9,seaweed,1200,basic,Meowing,2025-03-01
+Enby Ray,Evil Genius,Ray,33,Coral Cove,18,coral,9000,advanced,Planning Evil,2025-03-01
+Squidward,Tentacle Artist,Octopus,25,Seaweed Gardens,8,coral,3000,intermediate,Playing Clarinet,2025-03-01
+King Neptune,King,Neptune,50,Coral Cove,40,coral,20000,advanced,Ruling,2025-03-01
+Sandy,Inventor,Squirrel,18,Seaweed Gardens,6,shell,4000,advanced,Science Experiments,2025-03-01
+Fred,My Leg,Fish,9,Bubble Bay,1,coral,800,basic,Screaming,2025-03-01
+Pearl,Whale,Whale,30,Coral Cove,4,coral,8000,intermediate,Shopping,2025-03-01
+Plankton,Evil Genius,Plankton,3,Shell Shore,20,seaweed,500,basic,Stealing Krabby Patty Recipe,2025-03-01
+Jellyfish,Stinger,Jellyfish,11,Tidepool Terrace,5,seaweed,1300,basic,Stinging,2025-03-01
+Nemo,Clownfish,Clownfish,10,Tidepool Terrace,5,coral,1000,basic,Swimming,2025-03-01
+Mrs. Puff,Driving Instructor,Pufferfish,16,Seaweed Gardens,13,seaweed,2500,intermediate,Teaching Boating,2025-03-01
+Old Man Jenkins,Old Man,Fish,35,Coral Cove,30,coral,1500,basic,Telling Stories,2025-03-01
+No Name,Unknown,Unknown,0,Shell Shore,0,unknown,0,unknown,Unknown,2025-03-01
