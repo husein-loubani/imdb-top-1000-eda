@@ -1,10 +1,4 @@
-import builtins
-from IPython.display import display, Markdown
-from functools import wraps
-from typing import Optional, Callable
-import numpy as np
 import pandas as pd
-import inspect
 from checker import exercise_checker
 import matplotlib.pyplot as plt
 
